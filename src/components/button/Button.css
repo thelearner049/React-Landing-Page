@@ -1,0 +1,33 @@
+.primary-btn{
+    all: unset;
+    background-color: black;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+    gap: 8px;
+}
+
+.outline-btn{
+    all: unset;
+    background: white;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 95%;
+    gap: 8px;
+}
+

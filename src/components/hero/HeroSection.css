@@ -1,0 +1,56 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+  margin-top: 40px;
+}
+
+.hero-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.top-btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+form {
+  width: 100%;
+}
+
+.form-control {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  width: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-control input {
+  height: 40px;
+  padding: 0 8px;
+  
+}
+
+.form-control textarea {
+  padding: 8px;
+}
+
+.form-control label {
+  font-size: 14px;
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background-color: white;
+  padding: 0 10px;
+} 
+
+.hero-image img{
+    margin-left: 35px;
+}
